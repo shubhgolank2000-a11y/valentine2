@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Moksha ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: black;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .page {
+      display: none;
+      padding: 30px;
+      max-width: 520px;
+      animation: fadeIn 1s ease;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background: #8a2be2;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #a855f7;
+    }
+
+    .hint {
+      font-size: 0.8rem;
+      opacity: 0.6;
+      margin-top: 15px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="yeh-tune-kya-kiya.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Page 1 -->
+  <div class="page active">
+    <h1>Hey Moksha 👀</h1>
+    <p>
+      I know this looks like a random link…<br>
+      but please don’t close it 💜
+    </p>
+    <button onclick="startExperience()">Continue →</button>
+    <div class="hint">🔊 turn your volume up</div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page">
+    <p>
+      I just wanted to remind you of something…<br><br>
+      Out of everyone in this world,<br>
+      <strong>I choose you.</strong><br>
+      Every single day.
+    </p>
+    <button onclick="nextPage()">One more thing…</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page">
+    <p>
+     Please activate that single brain call of yours and listen to what I’m saying
+Moksha Rajawat I’m glad that I met you. I’m not very expressive but you mean a lot to me. .<br>
+     I like how you are so sassy but sweet at the same time. Never fails to make me laugh
+I love it when you blush and are speechless when I say those cheesy things. Whatever you say you need to accept your brand image has changed and I’m glad I’m the one who ruined it.
+<br>
+    I want to try many different things with you just because I enjoyed something yesterday which o never thought I would. Questioning I should reconsider my preferences😂<br>
+You have caused trouble for me so many times in office when I start smiling and blushing at your texts. <br>
+     These days have been very good and I hope we can continue to be like this
+You make me very happy
+I like you moksha❤️
+    </p>
+    <button onclick="nextPage()">Open your surprise 💝</button>
+  </div>
+
+  <!-- Page 4 -->
+  <div class="page">
+    <h1>Will you be my valentine? ❤️</h1>
+    <p>
+      Moksha,<br>
+      thank you for being you.<br>
+      I’m really grateful for us.
+    </p>
+    <p><strong></strong></p>
+  </div>
+
+  <script>
+    let current = 0;
+    const pages = document.querySelectorAll('.page');
+    const music = document.getElementById("bgMusic");
+
+    function startExperience() {
+      music.play();
+      nextPage();
+    }
+
+    function nextPage() {
+      pages[current].classList.remove('active');
+      current++;
+      if (current < pages.length) {
+        pages[current].classList.add('active');
+      }
+    }
+  </script>
+
+</body>
+</html>
